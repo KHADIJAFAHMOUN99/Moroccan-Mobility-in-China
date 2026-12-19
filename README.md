@@ -77,4 +77,4 @@ The project demonstrates the practical application of database design and manage
 
 **Project:** Moroccan Mobility in China (MMC)
 
-**Academic Year:** 2025–2026
+**Academic Year:** 2026–2027
